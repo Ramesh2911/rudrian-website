@@ -28,3 +28,4 @@ rider app/ios/
 rider app/*.apk
 
 node_modules
+config.bat

@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --port 5173 --strictPort",
-    "build": "tsc -b && vite build",
+    "dev": "node init && vite --port 5173 --strictPort",
+    "build": "node init && tsc -b && vite build",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview --port 5173"
   },
